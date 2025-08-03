@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight_indigo: #212842;
+  --color-vanilla_cream: #F0E7D5;
+  --font-syne: "Syne", sans-serif;
+}
+
+.heading {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #212842;
+}
+
+.second-heading {
+  font-family: 'Syne', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #212842;
+}
+
+.sub-heading {
+  font-family: 'Syne', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #212842;
+}
+
+.paragraph-text {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #212842;
+}
+
+.general-container{
+  border-radius: 13px;
+  border-color: #212842;
+  background: #F0E7D5;
+  border-width: 1px;
+  padding: 5px 10px;
+  box-shadow: 3px 4px 0 #212842;
+}
+
+.custom-list-disc {
+  list-style-type: circle;
+}
