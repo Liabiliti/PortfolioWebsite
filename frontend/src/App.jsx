@@ -18,7 +18,7 @@ const App = () => {
         <div className="w-full flex mb-5 gap-5 items-stretch">
           <div className="general-container md:flex">
             <div className="flex justify-center">
-              <img className="w-full max-w-lg h-auto" src={MeButWithSVGAndNoShapes} alt="Me but with SVG" />
+              <img className="w-full max-w-lg h-auto object-contain" src={MeButWithSVGAndNoShapes} alt="Me but with SVG" />
             </div>
 
             <div className="w-full h-100% flex flex-col justify-center gap-2 pl-4 pr-4 pb-4">
